@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Ahmad & Siti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- OPENING / COVER -->
+    <div class="cover" id="cover">
+        <div class="cover-content">
+            <p class="cover-subtitle">The Wedding Of</p>
+            <h1 class="cover-names">Ahmad & Siti</h1>
+            <p class="cover-date">Sabtu, 14 Februari 2026</p>
+            <p class="cover-to">Kepada Yth.<br><span>Bapak/Ibu/Saudara/i</span></p>
+            <button class="btn-open" id="btnOpen">
+                <i class="fas fa-envelope-open"></i> Buka Undangan
+            </button>
+        </div>
+        <div class="cover-decoration">
+            <div class="flower flower-top-left"></div>
+            <div class="flower flower-top-right"></div>
+            <div class="flower flower-bottom-left"></div>
+            <div class="flower flower-bottom-right"></div>
+        </div>
+    </div>
+
+    <!-- AUDIO -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+    <div class="music-control" id="musicControl">
+        <button class="btn-music" id="btnMusic">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- FLOATING PARTICLES -->
+    <div class="particles" id="particles"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="mainContent">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">We Are Getting Married</p>
+                <h2 class="hero-names">Ahmad & Siti</h2>
+                <div class="hero-divider">
+                    <span></span><i class="fas fa-heart"></i><span></span>
+                </div>
+                <p class="hero-date">Sabtu, 14 Februari 2026</p>
+                <a href="#countdown" class="btn-scroll">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+            <div class="hero-decoration top">
+                <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="rgba(255,255,255,0.05)" d="M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,128C960,128,1056,192,1152,208C1248,224,1344,192,1392,176L1440,160L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- BISMILLAH & SALAM -->
+        <section class="salam section-animate" id="salam">
+            <div class="container">
+                <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+                <p class="latin">Bismillahirrahmanirrahim</p>
+                <p class="salam-text">
+                    Assalamu'alaikum Warahmatullahi Wabarakatuh
+                </p>
+                <p class="message">
+                    Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan kami:
+                </p>
+            </div>
+        </section>
+
+        <!-- COUPLE SECTION -->
+        <section class="couple section-animate" id="couple">
+            <div class="container">
+                <div class="couple-wrapper">
+                    <div class="couple-card groom">
+                        <div class="couple-photo">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="Groom">
+                        </div>
+                        <h3>Ahmad Fauzi, S.T.</h3>
+                        <p class="couple-parent">Putra pertama dari<br><strong>Bapak H. Muhammad Rizki</strong><br>& <strong>Ibu Hj. Siti Aminah</strong></p>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> @ahmadfauzi</a>
+                    </div>
+                    <div class="couple-ampersand">&</div>
+                    <div class="couple-card bride">
+                        <div class="couple-photo">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop&crop=face" alt="Bride">
+                        </div>
+                        <h3>Siti Nurhaliza, S.Pd.</h3>
+                        <p class="couple-parent">Putri kedua dari<br><strong>Bapak H. Abdul Rahman</strong><br>& <strong>Ibu Hj. Dewi Kartika</strong></p>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> @sitinurhaliza</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section class="countdown section-animate" id="countdown">
+            <div class="container">
+                <h2 class="section-title">Menuju Hari Bahagia</h2>
+                <div class="countdown-wrapper">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label">Hari</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">Jam</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">Menit</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label">Detik</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QURAN VERSE -->
+        <section class="quran section-animate" id="quran">
+            <div class="container">
+                <div class="quran-card">
+                    <i class="fas fa-quran quran-icon"></i>
+                    <p class="quran-arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
+                    <p class="quran-translation">
+                        "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."
+                    </p>
+                    <p class="quran-source">— QS. Ar-Rum: 21 —</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOVE STORY -->
+        <section class="story section-animate" id="story">
+            <div class="container">
+                <h2 class="section-title">Love Story</h2>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Juni 2020</div>
+                            <h3>Pertama Bertemu</h3>
+                            <p>Kami pertama kali bertemu di acara seminar kampus. Senyuman pertama yang tak pernah terlupakan.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Januari 2021</div>
+                            <h3>Mulai Menjalin Hubungan</h3>
+                            <p>Setelah beberapa bulan saling mengenal, kami memutuskan untuk melangkah lebih serius.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Desember 2024</div>
+                            <h3>Lamaran</h3>
+                            <p>Dengan restu kedua orang tua, kami melangsungkan lamaran di hadapan keluarga besar.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <div class="timeline-date">Februari 2026</div>
+                            <h3>Hari Pernikahan</h3>
+                            <p>InsyaAllah, kami akan mengikat janji suci di hadapan Allah SWT. Doakan kami menjadi keluarga yang sakinah, mawaddah, warahmah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENT DETAILS -->
+        <section class="event section-animate" id="event">
+            <div class="container">
+                <h2 class="section-title">Detail Acara</h2>
+                <div class="event-wrapper">
+                    <div class="event-card akad">
+                        <div class="event-icon">
+                            <i class="fas fa-mosque"></i>
+                        </div>
+                        <h3>Akad Nikah</h3>
+                        <div class="event-detail">
+                            <p><i class="fas fa-calendar-alt"></i> Sabtu, 14 Februari 2026</p>
+                            <p><i class="fas fa-clock"></i> 08.00 - 10.00 WIB</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Masjid Al-Ikhlas</p>
+                            <p class="event-address">Jl. Mawar No. 123, Jakarta Selatan</p>
+                        </div>
+                        <a href="https://maps.google.com" target="_blank" class="btn-map">
+                            <i class="fas fa-map-marked-alt"></i> Lihat Peta
+                        </a>
+                    </div>
+                    <div class="event-card resepsi">
+                        <div class="event-icon">
+                            <i class="fas fa-glass-cheers"></i>
+                        </div>
+                        <h3>Resepsi</h3>
+                        <div class="event-detail">
+                            <p><i class="fas fa-calendar-alt"></i> Sabtu, 14 Februari 2026</p>
+                            <p><i class="fas fa-clock"></i> 11.00 - 14.00 WIB</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Ballroom Hotel Grand</p>
+                            <p class="event-address">Jl. Melati No. 456, Jakarta Selatan</p>
+                        </div>
+                        <a href="https://maps.google.com" target="_blank" class="btn-map">
+                            <i class="fas fa-map-marked-alt"></i> Lihat Peta
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery section-animate" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=500&fit=crop" alt="Gallery 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&h=500&fit=crop" alt="Gallery 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=400&h=500&fit=crop" alt="Gallery 3">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=400&h=500&fit=crop" alt="Gallery 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=400&h=500&fit=crop" alt="Gallery 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=500&fit=crop" alt="Gallery 6">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP -->
+        <section class="rsvp section-animate" id="rsvp">
+            <div class="container">
+                <h2 class="section-title">RSVP</h2>
+                <p class="section-subtitle">Mohon konfirmasi kehadiran Anda</p>
+                <form class="rsvp-form" id="rsvpForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="attendance" name="attendance" required>
+                            <option value="" disabled selected>Konfirmasi Kehadiran</option>
+                            <option value="hadir">✅ Ya, Saya akan hadir</option>
+                            <option value="tidak">❌ Maaf, Saya tidak bisa hadir</option>
+                            <option value="ragu">🤔 Masih ragu-ragu</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="guests" name="guests" placeholder="Jumlah Tamu" min="1" max="5">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" placeholder="Ucapan & Doa"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Kirim Konfirmasi
+                    </button>
+                </form>
+
+                <!-- Wishes Display -->
+                <div class="wishes" id="wishes">
+                    <h3>Ucapan & Doa</h3>
+                    <div class="wishes-list" id="wishesList">
+                        <div class="wish-item">
+                            <div class="wish-header">
+                                <div class="wish-avatar">B</div>
+                                <div>
+                                    <strong>Budi Santoso</strong>
+                                    <span class="wish-attendance hadir">✅ Hadir</span>
+                                </div>
+                            </div>
+                            <p>Barakallahu lakuma wa baraka 'alaikuma wa jama'a bainakuma fi khair. Semoga menjadi keluarga yang sakinah mawaddah warahmah! 🎉</p>
+                            <small>2 jam yang lalu</small>
+                        </div>
+                        <div class="wish-item">
+                            <div class="wish-header">
+                                <div class="wish-avatar">A</div>
+                                <div>
+                                    <strong>Anisa Rahma</strong>
+                                    <span class="wish-attendance hadir">✅ Hadir</span>
+                                </div>
+                            </div>
+                            <p>MasyaAllah, turut bahagia! Semoga pernikahan kalian diberkahi Allah SWT. Aamiin 🤲💕</p>
+                            <small>5 jam yang lalu</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GIFT / AMPLOP DIGITAL -->
+        <section class="gift section-animate" id="gift">
+            <div class="container">
+                <h2 class="section-title">Wedding Gift</h2>
+                <p class="section-subtitle">Doa restu Anda merupakan karunia yang sangat berarti bagi kami</p>
+                <div class="gift-wrapper">
+                    <div class="gift-card">
+                        <div class="gift-bank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bank_Central_Asia.svg/200px-Bank_Central_Asia.svg.png" alt="BCA" class="bank-logo" style="max-height: 30px;">
+                        </div>
+                        <p class="gift-number" id="rek1">1234567890</p>
+                        <p class="gift-name">a.n. Ahmad Fauzi</p>
+                        <button class="btn-copy" onclick="copyRekening('rek1')">
+                            <i class="fas fa-copy"></i> Salin No. Rekening
+                        </button>
+                    </div>
+                    <div class="gift-card">
+                        <div class="gift-bank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Bank_Mandiri_logo_2016.svg/200px-Bank_Mandiri_logo_2016.svg.png" alt="Mandiri" class="bank-logo" style="max-height: 30px;">
+                        </div>
+                        <p class="gift-number" id="rek2">0987654321</p>
+                        <p class="gift-name">a.n. Siti Nurhaliza</p>
+                        <button class="btn-copy" onclick="copyRekening('rek2')">
+                            <i class="fas fa-copy"></i> Salin No. Rekening
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Address for physical gifts -->
+                <div class="gift-address">
+                    <h3><i class="fas fa-gift"></i> Kirim Hadiah</h3>
+                    <p>Ahmad Fauzi<br>Jl. Mawar No. 123, RT 01/RW 02<br>Kel. Kebayoran, Kec. Kebayoran Baru<br>Jakarta Selatan 12110</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container">
+                <p class="footer-names">Ahmad & Siti</p>
+                <p class="footer-thanks">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.
+                </p>
+                <p class="footer-wassalam">
+                    Wassalamu'alaikum Warahmatullahi Wabarakatuh
+                </p>
+                <div class="footer-divider">
+                    <span></span><i class="fas fa-heart"></i><span></span>
+                </div>
+                <p class="footer-copy">
+                    © 2026 Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> by Ahmad & Siti
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
